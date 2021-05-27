@@ -1,5 +1,8 @@
 Welcome to the flutter_poolakey wiki!
 
+<img src="https://github.com/cafebazaar/flutter_poolakey/raw/master/repo_files/flutter_poolakey.jpg" width=600/><br/>
+
+
 Follow the below instructions.
 
 1. [Import the flutter_poolakey](https://github.com/cafebazaar/flutter_poolakey/wiki/1.-Import-the-flutter_poolakey)
