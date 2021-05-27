@@ -9,3 +9,5 @@ Follow the below instructions.
 * [Initiate a purchase or subscribe flow](https://github.com/cafebazaar/flutter_poolakey/wiki/Initiate-a-purchase-or-subscribe-flow)
 
 * [Consume purchased product](https://github.com/cafebazaar/flutter_poolakey/wiki/Consume-purchased-product)
+
+* [Get all purchased or subscribed products](https://github.com/cafebazaar/flutter_poolakey/wiki/Get-all-purchased-or-subscribed-products)
