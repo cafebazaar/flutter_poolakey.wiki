@@ -13,3 +13,5 @@ Follow the below instructions.
 5. [Get all purchased or subscribed products](https://github.com/cafebazaar/flutter_poolakey/wiki/5.-Get-all-purchased-or-subscribed-products)
 
 6. [Query single purchased or subscribed product](https://github.com/cafebazaar/flutter_poolakey/wiki/6.-Query-single-purchased-or-subscribed-product)
+
+6. [Get SKU details of your products](https://github.com/cafebazaar/flutter_poolakey/wiki/7.-Get-SKU-details-of-your-products)
