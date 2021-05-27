@@ -6,4 +6,4 @@ Follow the below instructions.
 
 * [Initialization](https://github.com/cafebazaar/flutter_poolakey/wiki/Initialization)
 
-* [Initiate a purchase flow](https://github.com/cafebazaar/flutter_poolakey/wiki/Initiate-a-purchase-flow)
+* [Initiate a purchase or subscribe flow](https://github.com/cafebazaar/flutter_poolakey/wiki/Initiate-a-purchase-or-subscribe-flow)
