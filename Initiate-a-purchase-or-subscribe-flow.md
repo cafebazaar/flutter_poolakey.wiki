@@ -1,13 +1,11 @@
-Initiate a **purchase** flow using the below code:
+Initiate a **purchase** or **subscribe** flow using the below code:
 
 ```dart
-await FlutterPoolakey.purchase('your product id (SKU)', payload: '');
-```
+/// To launch a purchase flow
+PurchaseInfo purchaseInfo = await FlutterPoolakey.purchase('your product id (SKU)', payload: '');
 
-Initiate a **subscribe** flow using the below code:
-
-```dart
-await FlutterPoolakey.subscribe('your product id (SKU)', payload: '');
+/// To launch a subscribe flow
+PurchaseInfo purchaseInfo = await FlutterPoolakey.subscribe('your product id (SKU)', payload: '');
 ```
 
 `productId` is your product's identifier (also known as SKU).
