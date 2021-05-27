@@ -7,3 +7,5 @@ Follow the below instructions.
 * [Initialization](https://github.com/cafebazaar/flutter_poolakey/wiki/Initialization)
 
 * [Initiate a purchase or subscribe flow](https://github.com/cafebazaar/flutter_poolakey/wiki/Initiate-a-purchase-or-subscribe-flow)
+
+* [Consume purchased product](https://github.com/cafebazaar/flutter_poolakey/wiki/Consume-purchased-product)
