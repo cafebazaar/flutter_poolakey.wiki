@@ -1,5 +1,3 @@
-## Welcome to the flutter_poolakey wiki!
-
 ### Let's add the dependency
 
 First of all, you need to add the `flutter_poolakey` dependency in your project's `pubspec.yaml` file:
