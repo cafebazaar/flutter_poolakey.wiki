@@ -1,7 +1,7 @@
 Initiate a purchase flow using the below code:
 
 ```dart
-await FlutterPoolakey.purchase("your product id (SKU)", payload: '');
+await FlutterPoolakey.purchase('your product id (SKU)', payload: '');
 ```
 
 `productId` is your product's identifier (also known as SKU).
