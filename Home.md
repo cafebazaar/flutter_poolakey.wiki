@@ -8,7 +8,7 @@ Feel free to check out our sample app source code [here](https://github.com/cafe
 
 1. [Import the flutter_poolakey](https://github.com/cafebazaar/flutter_poolakey/wiki/1.-Import-the-flutter_poolakey)
 
-2. [Initialization](https://github.com/cafebazaar/flutter_poolakey/wiki/2.-Initialization)
+2. [Construction and Connection](https://github.com/cafebazaar/flutter_poolakey/wiki/2.-Construction-and-Connection)
 
 3. [Initiate a purchase or subscribe flow](https://github.com/cafebazaar/flutter_poolakey/wiki/3.-Initiate-a-purchase-or-subscribe-flow)
 
